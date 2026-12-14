@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/nyxorobloxfruitlua/NYXORAHUB/refs/heads/main/NYXORAHUB"))() 
